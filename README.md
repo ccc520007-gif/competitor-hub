@@ -1,3 +1,3 @@
-# Analytics Hub
+# Competitor Research Hub
 
-Encrypted static analytics portal. Access requires the full link containing `#k=...`.
+Encrypted static competitor research portal. Access requires the full link containing .
